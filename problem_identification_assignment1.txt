@@ -1,0 +1,26 @@
+
+Scenario Based Learning
+
+A company works with number of employees, all the works are dependents on the employees. Even if one of the employees resign the job immediately then assigned work will be not finished at the time, so delivery of the project to the clients will be delayed. Company planned to make solution for this, they want to know which employee may resign next. If they know previously, they can arrange alternative to avoid such problem. As an AI Engineer you must give Solution to this.
+
+A. How will you achieve this in AI?
+
+To achieve the clients requirements. We must have a proper employee details like their previous records where they have worked, current role in this company with their performance status, age, years of experience with this details we can make our model learn and achieve our client requirements.
+
+B. Find out the 3 -Stage of Problem Identification
+
+Stage 1: Machine Learning
+Stage 2: Classification (predicts a Category)
+Stage 3: Semi-Supervised Learning (Requirement is clear. Input labels are defined.)
+
+C. Name the project
+Employee Voluntary turnover prediction
+
+D. Create the dummy Dataset.
+
+Input Features
+
+Name   |  Age  | Education  | Work Type  |  Years of exp. | performance  | Position         |
+---------------------------------------------------------------------------------------------
+aarthi |  29   |  BE CSE    | Hybrid     |  2             | Moderate     | junior developer | 
+arun   |  35   |  BE Mech   |  WFH       |  4             | Best         | senior developer |
